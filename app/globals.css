@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ivory-100 text-ink font-sans transition-colors duration-300;
+}
+
+html.dark body {
+  @apply bg-plum-900 text-ivory-100;
+}
+
+::selection {
+  @apply bg-blush-300 text-ink;
+}
+
+/* Visible, accessible focus ring for keyboard users */
+:focus-visible {
+  outline: 2px solid theme("colors.gold.300");
+  outline-offset: 2px;
+}
+
+/* Image / content skeleton shimmer used while lazy content loads */
+.skeleton {
+  @apply bg-ivory-300 dark:bg-plum-700 bg-[length:200%_100%] animate-shimmer;
+  background-image: linear-gradient(
+    90deg,
+    theme("colors.ivory.300") 0%,
+    theme("colors.ivory.200") 50%,
+    theme("colors.ivory.300") 100%
+  );
+}
+
+html.dark .skeleton {
+  background-image: linear-gradient(
+    90deg,
+    theme("colors.plum.700") 0%,
+    theme("colors.plum.600") 50%,
+    theme("colors.plum.700") 100%
+  );
+}
+
+/* Respect reduced-motion preference globally */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.container-app {
+  @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+}
+
+/* Keeps anchor-linked sections from landing underneath the sticky header. */
+section[id] {
+  scroll-margin-top: 4.5rem;
+}
+
+.section-heading {
+  @apply font-display text-3xl sm:text-4xl lg:text-5xl text-plum-600 dark:text-blush-200;
+}

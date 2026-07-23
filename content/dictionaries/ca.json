@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "title": "GAL NAILS | Manicura, Pedicura i Nail Art a Santa Coloma de Gramenet",
+    "description": "Estudi de manicura i pedicura a Santa Coloma de Gramenet, Barcelona. Manicura russa i semipermanent, ungles de gel i acríliques, nail art, pedicura spa. Demana la teva cita."
+  },
+  "nav": {
+    "inicio": "Inici",
+    "servicios": "Serveis",
+    "galeria": "Galeria",
+    "equipo": "Equip",
+    "opiniones": "Opinions",
+    "consejos": "Consells",
+    "contacto": "Contacte",
+    "cta": "Reservar cita"
+  },
+  "hero": {
+    "eyebrow": "Estudi de manicura i pedicura · Santa Coloma de Gramenet",
+    "title": "Unes mans cuidades comencen amb unes mans que et cuiden de veritat",
+    "subtitle": "A GAL NAILS mimem les teves mans i peus amb la tècnica precisa d'un estudi professional i el tracte proper d'un negoci de barri. Manicura, pedicura, ungles de gel i nail art, a la teva mida.",
+    "ctaPrimary": "Reservar cita",
+    "ctaSecondary": "Escriu-nos per WhatsApp",
+    "badges": ["4,9/5 a Google", "+8 anys al barri", "Productes professionals certificats"]
+  },
+  "services": {
+    "eyebrow": "Què fem",
+    "title": "Els nostres serveis",
+    "subtitle": "Cada tractament s'adapta a l'estat de les teves ungles i al resultat que busques. Treballem amb productes professionals i màxima higiene a cada cita.",
+    "priceNote": "Preus orientatius. El preu final pot variar segons l'estat de l'ungla i el disseny escollit.",
+    "cta": "Veure tots els serveis"
+  },
+  "gallery": {
+    "eyebrow": "La nostra feina",
+    "title": "Ungla a ungla",
+    "subtitle": "Una mostra dels nostres dissenys, del més discret al més atrevit. Fes clic a qualsevol foto per veure-la en gran.",
+    "filters": ["Totes", "Manicura", "Nail art", "Pedicura", "Abans i després"]
+  },
+  "about": {
+    "eyebrow": "La nostra història",
+    "title": "Un estudi de barri, amb molt d'ofici",
+    "paragraphs": [
+      "GAL NAILS va néixer a Santa Coloma de Gramenet amb una idea senzilla: crear un espai on cuidar-te les mans i els peus fos un moment només per a tu, sense presses i amb gent de confiança.",
+      "Des de llavors treballem cada dia perquè surtis de l'estudi amb les ungles que volies ensenyar i amb la sensació d'haver-te regalat una estona.",
+      "Seguim sent un estudi petit: ens recordem del teu nom, de com t'agrada l'esmalt i cuidem cada detall com si fos per a nosaltres mateixes."
+    ],
+    "stats": [
+      { "value": "+8 anys", "label": "cuidant mans i peus al barri" },
+      { "value": "+3.000", "label": "clientes ateses" },
+      { "value": "4,9/5", "label": "valoració mitjana a Google" },
+      { "value": "100%", "label": "productes professionals certificats" }
+    ]
+  },
+  "team": {
+    "eyebrow": "Qui som",
+    "title": "L'equip de GAL NAILS",
+    "subtitle": "Un equip petit, proper i apassionat pel seu ofici. Cada clienta marxa amb les ungles —i el dia— millor del que va arribar."
+  },
+  "testimonials": {
+    "eyebrow": "Opinions reals",
+    "title": "El que diuen les nostres clientes",
+    "subtitle": "Ressenyes reals del nostre Perfil d'Empresa de Google. Només mostrem valoracions de 4 i 5 estrelles.",
+    "cta": "Veure totes les opinions a Google"
+  },
+  "faq": {
+    "eyebrow": "Dubtes freqüents",
+    "title": "Preguntes freqüents",
+    "subtitle": "Tot el que les nostres clientes ens pregunten abans de la primera cita.",
+    "items": [
+      {
+        "q": "Necessito demanar cita prèvia o puc venir sense avisar?",
+        "a": "Recomanem sempre reservar cita per assegurar-te el forat just que necessites i no haver d'esperar. Ho pots fer per telèfon, WhatsApp o el formulari d'aquesta web."
+      },
+      {
+        "q": "Quant dura una manicura semipermanent?",
+        "a": "Amb bones cures, l'esmalt semipermanent aguanta entre 2 i 3 setmanes sense perdre brillantor ni descantellar-se."
+      },
+      {
+        "q": "Puc fer-me la manicura si porto ungles de gel o acríliques d'un altre centre?",
+        "a": "Sí. Fem retirada professional de qualsevol extensió, tenint cura al màxim de l'ungla natural abans d'aplicar el nou servei."
+      },
+      {
+        "q": "Treballeu amb ungles febles, malmeses o sensibles?",
+        "a": "Sí, fem servir marques professionals pensades per minimitzar el dany i comptem amb tractaments enfortidors específics per a ungles malmeses o trencadisses."
+      },
+      {
+        "q": "Quant dura una cita d'ungles de gel o acríliques?",
+        "a": "Entre 1h30 i 2h segons el disseny escollit. Si vols un nail art elaborat, t'aconsellem avisar-ho en reservar perquè et reservem el temps just."
+      },
+      {
+        "q": "Feu manicura per a nenes o esdeveniments com casaments?",
+        "a": "Sí, adaptem manicures i esmalts senzills per a les més petites, i també preparem mans i peus per a casaments i esdeveniments especials. Explica'ns l'esdeveniment en reservar i t'assessorem."
+      },
+      {
+        "q": "Quines formes de pagament accepteu?",
+        "a": "Acceptem efectiu, targeta i Bizum."
+      },
+      {
+        "q": "Teniu pàrquing o accés fàcil a prop de l'estudi?",
+        "a": "Som a l'Av. de la Generalitat, 27, molt ben comunicat amb transport públic i amb zones d'aparcament properes a la mateixa avinguda."
+      }
+    ]
+  },
+  "blog": {
+    "eyebrow": "Blog",
+    "title": "Consells per a les teves mans i peus",
+    "subtitle": "Idees i trucs de l'equip de GAL NAILS perquè la teva manicura duri més i les teves ungles estiguin sempre sanes.",
+    "readMore": "Llegir més",
+    "readTime": "min de lectura",
+    "back": "Tornar als consells"
+  },
+  "contact": {
+    "eyebrow": "Som aquí",
+    "title": "Contacte",
+    "subtitle": "Escriu-nos, truca'ns o passa't per l'estudi. Estarem encantades de resoldre els teus dubtes.",
+    "formTitle": "Escriu-nos",
+    "reasons": ["Demanar cita", "Consulta general"],
+    "labels": {
+      "name": "Nom",
+      "email": "Email",
+      "phone": "Telèfon",
+      "reason": "Motiu de contacte",
+      "message": "Explica'ns què necessites",
+      "submit": "Enviar missatge",
+      "sending": "Enviant…",
+      "success": "Gràcies! Hem rebut el teu missatge i et respondrem com més aviat millor.",
+      "error": "S'ha produït un error en enviar el formulari. Torna-ho a provar o escriu-nos per WhatsApp."
+    },
+    "hoursTitle": "Horari",
+    "addressTitle": "On som",
+    "mapCta": "Com arribar",
+    "phoneCta": "Trucar ara",
+    "whatsappCta": "Escriure per WhatsApp",
+    "days": {
+      "mon": "Dilluns",
+      "tue": "Dimarts",
+      "wed": "Dimecres",
+      "thu": "Dijous",
+      "fri": "Divendres",
+      "sat": "Dissabte",
+      "sun": "Diumenge"
+    },
+    "closed": "Tancat"
+  },
+  "whatsapp": {
+    "ariaLabel": "Contactar per WhatsApp",
+    "tooltip": "Necessites ajuda? Escriu-nos",
+    "defaultMessage": "Hola GAL NAILS, m'agradaria més informació sobre els vostres serveis."
+  },
+  "cookies": {
+    "title": "La teva privacitat ens importa",
+    "text": "Fem servir cookies pròpies i de tercers per millorar la teva experiència de navegació i analitzar l'ús de la web. Pots acceptar-les totes, rebutjar-les o personalitzar la teva elecció.",
+    "acceptAll": "Acceptar totes",
+    "rejectAll": "Rebutjar",
+    "customize": "Personalitzar",
+    "save": "Desar preferències",
+    "necessary": "Necessàries",
+    "necessaryDesc": "Imprescindibles pel funcionament de la web. Sempre actives.",
+    "analytics": "Analítiques",
+    "analyticsDesc": "Ens ajuden a entendre com s'utilitza la web per millorar-la.",
+    "marketing": "Marxandatge",
+    "marketingDesc": "S'utilitzen per mostrar contingut i anuncis rellevants.",
+    "policyLink": "Política de cookies"
+  },
+  "footer": {
+    "about": "Estudi de manicura i pedicura a Santa Coloma de Gramenet. Cuidem les teves mans i peus amb tècnica professional i tracte proper des de fa més de 8 anys.",
+    "linksTitle": "Navegació",
+    "legalTitle": "Legal",
+    "hoursTitle": "Horari",
+    "contactTitle": "Contacte",
+    "socialTitle": "Segueix-nos",
+    "socialPending": "Molt aviat a les xarxes socials",
+    "legal": {
+      "notice": "Avís legal",
+      "privacy": "Política de privacitat",
+      "cookies": "Política de cookies"
+    },
+    "rights": "Tots els drets reservats."
+  },
+  "booking": {
+    "title": "Reserva la teva cita",
+    "subtitle": "Tria servei, data i hora. Confirmarem la teva cita per WhatsApp o email en menys de 24h.",
+    "serviceLabel": "Servei",
+    "dateLabel": "Data",
+    "timeLabel": "Hora",
+    "nameLabel": "Nom",
+    "phoneLabel": "Telèfon",
+    "emailLabel": "Email",
+    "notesLabel": "Notes (opcional)",
+    "confirm": "Confirmar reserva",
+    "confirming": "Enviant…",
+    "successTitle": "Sol·licitud enviada!",
+    "successText": "Hem rebut la teva sol·licitud de cita. En menys de 24h et confirmem l'horari per WhatsApp o email.",
+    "closeCta": "Tancar",
+    "newBooking": "Fer una altra reserva",
+    "noSlots": "No queden forats aquell dia, prova amb una altra data.",
+    "selectSlot": "Tria una hora disponible",
+    "step1": "1. Servei",
+    "step2": "2. Data i hora",
+    "step3": "3. Les teves dades"
+  },
+  "openStatus": {
+    "openNow": "Obert ara",
+    "closedNow": "Tancat ara",
+    "opensAt": "Obre a les {time}",
+    "closesAt": "Tanca a les {time}"
+  },
+  "common": {
+    "skipToContent": "Vés al contingut",
+    "language": "Idioma",
+    "toggleTheme": "Canviar entre mode clar i fosc",
+    "menu": "Menú",
+    "close": "Tancar"
+  }
+}

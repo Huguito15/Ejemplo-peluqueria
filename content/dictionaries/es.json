@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "title": "GAL NAILS | Manicura, Pedicura y Nail Art en Santa Coloma de Gramenet",
+    "description": "Estudio de manicura y pedicura en Santa Coloma de Gramenet, Barcelona. Manicura rusa y semipermanente, uñas de gel y acrílicas, nail art, pedicura spa. Pide tu cita."
+  },
+  "nav": {
+    "inicio": "Inicio",
+    "servicios": "Servicios",
+    "galeria": "Galería",
+    "equipo": "Equipo",
+    "opiniones": "Opiniones",
+    "consejos": "Consejos",
+    "contacto": "Contacto",
+    "cta": "Reservar cita"
+  },
+  "hero": {
+    "eyebrow": "Estudio de manicura y pedicura · Santa Coloma de Gramenet",
+    "title": "Unas manos cuidadas empiezan por unas manos que te cuidan de verdad",
+    "subtitle": "En GAL NAILS mimamos tus manos y pies con la técnica precisa de un estudio profesional y el trato cercano de un negocio de barrio. Manicura, pedicura, uñas de gel y nail art, a tu medida.",
+    "ctaPrimary": "Reservar cita",
+    "ctaSecondary": "Escríbenos por WhatsApp",
+    "badges": ["4,9/5 en Google", "+8 años en el barrio", "Productos profesionales certificados"]
+  },
+  "services": {
+    "eyebrow": "Qué hacemos",
+    "title": "Nuestros servicios",
+    "subtitle": "Cada tratamiento se adapta al estado de tus uñas y al resultado que buscas. Trabajamos con productos profesionales y máxima higiene en cada cita.",
+    "priceNote": "Precios orientativos. El precio final puede variar según el estado de la uña y el diseño elegido.",
+    "cta": "Ver todos los servicios"
+  },
+  "gallery": {
+    "eyebrow": "Nuestro trabajo",
+    "title": "Uña a uña",
+    "subtitle": "Una muestra de nuestros diseños, del más discreto al más atrevido. Haz clic en cualquier foto para verla en grande.",
+    "filters": ["Todos", "Manicura", "Nail art", "Pedicura", "Antes y después"]
+  },
+  "about": {
+    "eyebrow": "Nuestra historia",
+    "title": "Un estudio de barrio, con mucho oficio",
+    "paragraphs": [
+      "GAL NAILS nació en Santa Coloma de Gramenet con una idea sencilla: crear un espacio donde cuidarte las manos y los pies fuera un momento solo para ti, sin prisas y con gente de confianza.",
+      "Desde entonces trabajamos cada día para que salgas del estudio con las uñas que querías enseñar y con la sensación de haberte regalado un ratito.",
+      "Seguimos siendo un estudio pequeño: nos acordamos de tu nombre, de cómo te gusta el esmaltado y cuidamos cada detalle como si fuera para nosotras mismas."
+    ],
+    "stats": [
+      { "value": "+8 años", "label": "cuidando manos y pies en el barrio" },
+      { "value": "+3.000", "label": "clientas atendidas" },
+      { "value": "4,9/5", "label": "valoración media en Google" },
+      { "value": "100%", "label": "productos profesionales certificados" }
+    ]
+  },
+  "team": {
+    "eyebrow": "Quiénes somos",
+    "title": "El equipo de GAL NAILS",
+    "subtitle": "Un equipo pequeño, cercano y apasionado por su oficio. Cada clienta se va con las uñas —y el día— mejor de lo que llegó."
+  },
+  "testimonials": {
+    "eyebrow": "Opiniones reales",
+    "title": "Lo que dicen nuestras clientas",
+    "subtitle": "Reseñas reales de nuestro Perfil de Empresa de Google. Solo mostramos valoraciones de 4 y 5 estrellas.",
+    "cta": "Ver todas las opiniones en Google"
+  },
+  "faq": {
+    "eyebrow": "Dudas frecuentes",
+    "title": "Preguntas frecuentes",
+    "subtitle": "Todo lo que nuestras clientas nos preguntan antes de la primera cita.",
+    "items": [
+      {
+        "q": "¿Necesito pedir cita previa o puedo venir sin avisar?",
+        "a": "Recomendamos siempre reservar cita para asegurarte el hueco justo que necesitas y no tener que esperar. Puedes hacerlo por teléfono, WhatsApp o el formulario de esta web."
+      },
+      {
+        "q": "¿Cuánto dura una manicura semipermanente?",
+        "a": "Con buenos cuidados, el esmaltado semipermanente aguanta entre 2 y 3 semanas sin perder brillo ni descascarillarse."
+      },
+      {
+        "q": "¿Puedo hacerme la manicura si llevo uñas de gel o acrílicas de otro centro?",
+        "a": "Sí. Hacemos retirada profesional de cualquier extensión, cuidando al máximo la uña natural antes de aplicar el nuevo servicio."
+      },
+      {
+        "q": "¿Trabajáis con uñas débiles, dañadas o sensibles?",
+        "a": "Sí, usamos marcas profesionales pensadas para minimizar el daño y contamos con tratamientos fortalecedores específicos para uñas dañadas o quebradizas."
+      },
+      {
+        "q": "¿Cuánto dura una cita de uñas de gel o acrílicas?",
+        "a": "Entre 1h30 y 2h según el diseño elegido. Si quieres un nail art elaborado te recomendamos avisarlo al reservar, así te reservamos el tiempo justo."
+      },
+      {
+        "q": "¿Hacéis manicura para niñas o eventos como bodas?",
+        "a": "Sí, adaptamos manicuras y esmaltados sencillos para las más peques, y también preparamos manos y pies para bodas y eventos especiales. Cuéntanos el evento al reservar y te asesoramos."
+      },
+      {
+        "q": "¿Qué formas de pago aceptáis?",
+        "a": "Aceptamos efectivo, tarjeta y Bizum."
+      },
+      {
+        "q": "¿Tenéis parking o fácil acceso cerca del estudio?",
+        "a": "Estamos en Av. de la Generalitat, 27, muy bien comunicado en transporte público y con zonas de aparcamiento cercanas en la propia avenida."
+      }
+    ]
+  },
+  "blog": {
+    "eyebrow": "Blog",
+    "title": "Consejos para tus manos y pies",
+    "subtitle": "Ideas y trucos del equipo de GAL NAILS para que tu manicura dure más y tus uñas estén siempre sanas.",
+    "readMore": "Leer más",
+    "readTime": "min de lectura",
+    "back": "Volver a los consejos"
+  },
+  "contact": {
+    "eyebrow": "Estamos aquí",
+    "title": "Contacto",
+    "subtitle": "Escríbenos, llámanos o pásate por el estudio. Estaremos encantadas de resolver tus dudas.",
+    "formTitle": "Escríbenos",
+    "reasons": ["Pedir cita", "Consulta general"],
+    "labels": {
+      "name": "Nombre",
+      "email": "Email",
+      "phone": "Teléfono",
+      "reason": "Motivo de contacto",
+      "message": "Cuéntanos qué necesitas",
+      "submit": "Enviar mensaje",
+      "sending": "Enviando…",
+      "success": "¡Gracias! Hemos recibido tu mensaje y te responderemos lo antes posible.",
+      "error": "Ha ocurrido un error al enviar el formulario. Prueba de nuevo o escríbenos por WhatsApp."
+    },
+    "hoursTitle": "Horario",
+    "addressTitle": "Dónde estamos",
+    "mapCta": "Cómo llegar",
+    "phoneCta": "Llamar ahora",
+    "whatsappCta": "Escribir por WhatsApp",
+    "days": {
+      "mon": "Lunes",
+      "tue": "Martes",
+      "wed": "Miércoles",
+      "thu": "Jueves",
+      "fri": "Viernes",
+      "sat": "Sábado",
+      "sun": "Domingo"
+    },
+    "closed": "Cerrado"
+  },
+  "whatsapp": {
+    "ariaLabel": "Contactar por WhatsApp",
+    "tooltip": "¿Necesitas ayuda? Escríbenos",
+    "defaultMessage": "Hola GAL NAILS, me gustaría más información sobre vuestros servicios."
+  },
+  "cookies": {
+    "title": "Tu privacidad nos importa",
+    "text": "Usamos cookies propias y de terceros para mejorar tu experiencia de navegación y analizar el uso de la web. Puedes aceptarlas todas, rechazarlas o personalizar tu elección.",
+    "acceptAll": "Aceptar todas",
+    "rejectAll": "Rechazar",
+    "customize": "Personalizar",
+    "save": "Guardar preferencias",
+    "necessary": "Necesarias",
+    "necessaryDesc": "Imprescindibles para el funcionamiento de la web. Siempre activas.",
+    "analytics": "Analíticas",
+    "analyticsDesc": "Nos ayudan a entender cómo se usa la web para mejorarla.",
+    "marketing": "Marketing",
+    "marketingDesc": "Se usan para mostrar contenido y anuncios relevantes.",
+    "policyLink": "Política de cookies"
+  },
+  "footer": {
+    "about": "Estudio de manicura y pedicura en Santa Coloma de Gramenet. Cuidamos tus manos y pies con técnica profesional y trato cercano desde hace más de 8 años.",
+    "linksTitle": "Navegación",
+    "legalTitle": "Legal",
+    "hoursTitle": "Horario",
+    "contactTitle": "Contacto",
+    "socialTitle": "Síguenos",
+    "socialPending": "Muy pronto en redes sociales",
+    "legal": {
+      "notice": "Aviso legal",
+      "privacy": "Política de privacidad",
+      "cookies": "Política de cookies"
+    },
+    "rights": "Todos los derechos reservados."
+  },
+  "booking": {
+    "title": "Reserva tu cita",
+    "subtitle": "Elige servicio, fecha y hora. Confirmaremos tu cita por WhatsApp o email en menos de 24h.",
+    "serviceLabel": "Servicio",
+    "dateLabel": "Fecha",
+    "timeLabel": "Hora",
+    "nameLabel": "Nombre",
+    "phoneLabel": "Teléfono",
+    "emailLabel": "Email",
+    "notesLabel": "Notas (opcional)",
+    "confirm": "Confirmar reserva",
+    "confirming": "Enviando…",
+    "successTitle": "¡Solicitud enviada!",
+    "successText": "Hemos recibido tu solicitud de cita. En menos de 24h te confirmamos el horario por WhatsApp o email.",
+    "closeCta": "Cerrar",
+    "newBooking": "Hacer otra reserva",
+    "noSlots": "No quedan huecos ese día, prueba con otra fecha.",
+    "selectSlot": "Elige una hora disponible",
+    "step1": "1. Servicio",
+    "step2": "2. Fecha y hora",
+    "step3": "3. Tus datos"
+  },
+  "openStatus": {
+    "openNow": "Abierto ahora",
+    "closedNow": "Cerrado ahora",
+    "opensAt": "Abre a las {time}",
+    "closesAt": "Cierra a las {time}"
+  },
+  "common": {
+    "skipToContent": "Saltar al contenido",
+    "language": "Idioma",
+    "toggleTheme": "Cambiar entre modo claro y oscuro",
+    "menu": "Menú",
+    "close": "Cerrar"
+  }
+}
